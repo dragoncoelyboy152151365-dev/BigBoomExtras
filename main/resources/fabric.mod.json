@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "bigboomextras",
+  "version": "${version}",
+  "name": "BigBoomExtras",
+  "description": "Adds the /bigboomextras command with a dramatic black hole ability!",
+  "authors": [
+    "dragoncoelyboy152151365"
+  ],
+  "contact": {
+    "homepage": "https://github.com/dragoncoelyboy152151365-dev/BigBoomExtras",
+    "sources": "https://github.com/dragoncoelyboy152151365-dev/BigBoomExtras"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.bigboomextras.BigBoomExtras"
+    ],
+    "server": [
+      "com.bigboomextras.BigBoomExtras"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.11"
+  }
+}
